@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Rock Paper Scissors</title>
+  </head>
+  <body>
+
+   
+    <div id="game-screen">
+
+      <header>
+        <img src="./images/logo.svg" alt="Rock Paper Scissors" />
+        <div id="score-box">
+          <p>Score</p>
+          <span id="score">0</span>
+        </div>
+      </header>
+
+      <div id="choices">
+        <button id="rock" class="choice">
+          <img src="./images/icon-rock.svg" alt="Rock" />
+        </button>
+        <button id="paper" class="choice">
+          <img src="./images/icon-paper.svg" alt="Paper" />
+        </button>
+        <button id="scissors" class="choice">
+          <img src="./images/icon-scissors.svg" alt="Scissors" />
+        </button>
+      </div>
+
+    </div>
+
+    <div id="result-screen">
+
+      <header>
+        <img src="./images/logo.svg" alt="Rock Paper Scissors" />
+        <div id="score-box-result">
+          <p>Score</p>
+          <span id="score-result">0</span>
+        </div>
+      </header>
+
+      <div id="result-display">
+        <div class="picked">
+          <p>You picked</p>
+          <div id="player-pick"></div>
+        </div>
+        <div class="picked">
+          <p>The house picked</p>
+          <div id="house-pick"></div>
+        </div>
+      </div>
+
+      <div id="outcome">
+        <h2 id="outcome-text"></h2>
+        <button id="play-again">Play Again</button>
+      </div>
+
+    </div>
+
+    <div id="modal-overlay">
+      <div id="modal">
+        <h2>Rules</h2>
+        <img src="./images/image-rules.svg" alt="Rules diagram" />
+        <button id="close-modal">
+          <img src="./images/icon-close.svg" alt="Close" />
+        </button>
+      </div>
+    </div>
+
+    <button id="rules-btn">Rules</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
